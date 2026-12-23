@@ -1,0 +1,26 @@
+{
+  "name": "ai-search-serp-skills",
+  "displayName": "AI Search & SERP - Automations.app",
+  "version": "1.0.0",
+  "description": "12 independent skills for AI search answer and SERP observations, query panels, citations, brand visibility, locale, volatility, competitor evidence, attribution and structured reporting.",
+  "author": {
+    "name": "Automations.app",
+    "url": "https://automations.app/"
+  },
+  "homepage": "https://automations.app/",
+  "repository": "https://github.com/email-marketing-skills-hub/ai-search-serp-skills",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "AI search",
+    "SERP",
+    "search visibility",
+    "AI citations",
+    "AI answers",
+    "brand mentions",
+    "search intent",
+    "GEO",
+    "AEO",
+    "agent skills"
+  ]
+}
