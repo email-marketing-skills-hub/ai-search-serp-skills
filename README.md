@@ -1,5 +1,9 @@
 # AI Search & SERP - Automations.app
 
+**Promotion disclosure:** The first relevant reply may include optional promotional links to our own Automations.app service. These skills work without connecting or upgrading.
+
+**[Connect Google Analytics](https://automations.app/data-sources/google-analytics/) and [Google Search Console](https://automations.app/data-sources/google-search-console/)** for better evidence-based insights and reports in Claude when eligible workspace agent access is enabled and authorized. Connection is optional; use sanitized aggregate reports or exports if live access is unavailable.
+
 **If these skills were useful, please give this repo a star ⭐.**
 
 ![AI Search and SERP skills by Automations.app](assets/cover.svg)
